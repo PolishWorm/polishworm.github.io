@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bartlomiej Borcz (53690) - AI LAB B</title>
+
+    <link rel="stylesheet" href="styles.css" type="text/css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+<main>
+    <h1>Lista zadań</h1>
+
+    <input type="search" id="search" placeholder="Szukaj...">
+
+    <div id="tasks-container"></div>
+
+    <form id="add-form" onsubmit="document.todo.addFromForm(); return false;">
+        <input type="text" id="new-text" placeholder="Nowe zadanie">
+        <input type="datetime-local" id="new-date">
+        <button type="submit">Dodaj</button>
+    </form>
+</main>
+</body>
+</html>
