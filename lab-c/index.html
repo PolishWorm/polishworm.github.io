@@ -1,14 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bartlomiej Borcz (53690) - AI LAB C</title>
 
+    <link rel="stylesheet" href="leaflet-1.9.4/leaflet.css" type="text/css">
+    <script src="leaflet-1.9.4/leaflet-src.js"></script>
+    <script src="leaflet-1.9.4/leaflet-providers.js"></script>
+    <script src="leaflet-1.9.4/leaflet-image.js"></script>
+
     <link rel="stylesheet" href="styles.css" type="text/css">
     <script src="scripts.js" defer></script>
 </head>
 <body>
+<h1>Puzzle z mapy</h1>
 
+<div class="row">
+    <div class="column">
+        <h2>Mapa</h2>
+        <div id="map"></div>
+        <button id="location-button">Moja lokalizacja</button>
+        <button id="download-button">Pobierz mapę</button>
+        <p id="coords">Współrzędne: brak</p>
+    </div>
+    <div class="column">
+        <h2>Mapa rastrowa</h2>
+        <canvas id="raster" width="600" height="400"></canvas>
+    </div>
+</div>
+
+<div class="row">
+    <div class="column">
+        <h2>Stół</h2>
+        <div id="table"></div>
+    </div>
+    <div class="column">
+        <h2>Plansza</h2>
+        <div id="board"></div>
+    </div>
+</div>
 </body>
 </html>

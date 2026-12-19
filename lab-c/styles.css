@@ -1,3 +1,68 @@
 body {
   background-color: #e6f1fc;
+  font-family: Arial, sans-serif;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.column {
+  margin-right: 30px;
+}
+
+button {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+#map {
+  width: 600px;
+  height: 400px;
+  border: 1px solid black;
+}
+
+#raster {
+  border: 1px solid black;
+}
+
+#table {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  width: 640px;
+  min-height: 400px;
+  border: 2px dashed black;
+}
+
+#board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 600px;
+  height: 400px;
+  border: 1px solid black;
+}
+
+.slot {
+  width: 150px;
+  height: 100px;
+  outline: 1px dashed black;
+}
+
+.piece {
+  margin: 5px;
+  cursor: grab;
+}
+
+.slot .piece {
+  margin: 0;
+}
+
+.dragged {
+  opacity: 0.4;
+}
+
+.drag-over {
+  background-color: white;
 }
