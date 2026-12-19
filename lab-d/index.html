@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +9,21 @@
     <script src="scripts.js" defer></script>
 </head>
 <body>
+<main>
+    <h1>Pogoda</h1>
 
+    <form id="search-form">
+        <input type="text" id="city" placeholder="Wpisz miejscowość, np. Szczecin">
+        <button type="submit">Pogoda</button>
+    </form>
+
+    <h2 id="city-name">Wpisz miejscowość, aby zobaczyć pogodę</h2>
+
+    <section id="weather">
+        <div class="card">
+            <p>Tu pojawi się bieżąca pogoda i prognoza.</p>
+        </div>
+    </section>
+</main>
 </body>
 </html>

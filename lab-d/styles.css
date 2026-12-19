@@ -1,3 +1,52 @@
 body {
-  background-color: #e6f1fc;
+  background-color: #4f8739;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+#search-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#city {
+  flex-grow: 1;
+  font-size: 18px;
+  padding: 8px;
+}
+
+#search-form button {
+  font-size: 18px;
+  background-color: #ffb347;
+}
+
+#weather {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.card {
+  width: 150px;
+  background-color: white;
+  color: #4f8739;
+  border-top: 5px solid #ffb347;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.temp {
+  font-size: 26px;
+  font-weight: bold;
 }
